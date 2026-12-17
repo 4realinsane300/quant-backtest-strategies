@@ -1,3 +1,5 @@
+![Quant Backtest Strategies: 28 strategies on real BTC data, buy and hold vs the rest](assets/cover.png)
+
 # quant-backtest-strategies
 
 A quant research playbook for AI agents, plus the small engine to check it.
