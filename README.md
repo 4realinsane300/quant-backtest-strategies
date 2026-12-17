@@ -7,7 +7,6 @@ shows every result next to buy-and-hold.
 **Works on any asset with daily bars: stocks, ETFs, FX, futures, crypto.**
 Bring your own csv. The engine does not care what the asset is.
 
-**Paper only. Backtests run on past data. Not financial advice.**
 
 ---
 
