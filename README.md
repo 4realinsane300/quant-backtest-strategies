@@ -112,6 +112,8 @@ settings: **373 backtests across 28 strategies. 87 made money (23%).
 338 beat holding (91%). Median -13.1%, worst -52.5%, best +29.4%.**
 Beating a falling asset is not the same as winning. That is the point.
 
+![373 backtests: 87 made money, 286 lost money](assets/sweep_distribution.png)
+
 `robustness.py` on the same file: the plain trend rule made money at 3 of 6
 settings, momentum at 0 of 5, breakout at 0 of 7, and the sign of most
 results flipped between the first 60% and the last 40% of the data.
